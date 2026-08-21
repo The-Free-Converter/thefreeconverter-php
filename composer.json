@@ -1,0 +1,36 @@
+{
+    "name": "thefreeconverter/thefreeconverter",
+    "description": "Official PHP SDK for The Free Converter - Fast, secure, and privacy-focused conversion, calculation, and text utilities.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "The Free Converter Team",
+            "homepage": "https://thefreeconverter.com"
+        }
+    ],
+    "homepage": "https://thefreeconverter.com",
+    "support": {
+        "issues": "https://thefreeconverter.com/contact",
+        "source": "https://github.com/moazam1/thefreeconverter"
+    },
+    "keywords": [
+        "thefreeconverter",
+        "converter",
+        "file-converter",
+        "pdf-converter",
+        "vat-calculator",
+        "gst-calculator",
+        "compound-interest",
+        "mortgage-calculator",
+        "seo-tools"
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TheFreeConverter\\": "src/"
+        }
+    }
+}
